@@ -2,6 +2,7 @@
 
 <p align="center">
   Computer Science & Information Engineering student at Tamkang University 🇹🇼
+  2024-2028
 </p>
 
 <p align="center">
