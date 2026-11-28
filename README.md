@@ -1,57 +1,81 @@
-<h1 align="center">Hey, I'm Lordwish Sylvaince 👋</h1>
+<h1 align="center">Hi, I'm Lordwish 👋</h1>
+<p align="center"><b>史洛君 · CS student · Systems programmer · Trader</b></p>
 
 <p align="center">
-  Computer Science & Information Engineering student at Tamkang University 🇹🇼
-  2024-2028
-</p>
-
-<p align="center">
-  <a href="mailto:lordwishsylvaince1236@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://instagram.com/lordwish058">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white" />
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00FF41&center=true&vCenter=true&width=600&lines=%3E+whoami;%3E+Lordwish+from+Haiti+%F0%9F%87%AD%F0%9F%87%B9;%3E+building+a+database+in+C%2B%2B...;%3E+git+push+--force+dreams" alt="Typing SVG" />
 </p>
 
 ---
 
-### 🛠 Skills & Tools
+### 🧑‍💻 About me
+
+```cpp
+class Lordwish {
+  string from      = "Haiti 🇭🇹";
+  string lives_in  = "Taiwan 🇹🇼";
+  string studies   = "CSIE @ Tamkang University (2024 - 2028)";
+  vector<string> speaks = {"Haitian Creole", "French", "English", "Mandarin", "Spanish"};
+  vector<string> focus  = {"systems programming", "web dev", "databases"};
+  string building  = "my own database and a Redis clone in C++";
+  string goal      = "build my own OS, compiler, shell and more, from scratch";
+  bool coffee_required = true;
+};
+```
+
+---
+
+### 🛠️ Skills & Tools
+
+<!--
+  Each row is one image. height="24" makes the icons half of the normal 48px.
+  To add or remove a logo, edit the names after ?i= (comma separated).
+-->
 
 **Languages**
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=py,c,cpp,php,js,ts,html,css,bash" />
-</p>
+<img src="https://skillicons.dev/icons?i=py,c,cpp,php,js,ts,html,css,bash" height="24" alt="Languages" />
 
 **Cloud & DevOps**
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=linux,docker,kubernetes,aws,azure,gcp,nginx" />
-</p>
+<img src="https://skillicons.dev/icons?i=linux,docker,kubernetes,aws,azure,gcp,nginx" height="24" alt="Cloud and DevOps" />
 
 **Databases**
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis" />
-</p>
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis" height="24" alt="Databases" />
 
 **Tools**
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,vim,nodejs" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vim,nodejs" height="24" alt="Tools" />
+
+---
+
+### 🚧 Currently building
+
+- 🗄️ **Database from scratch** in C++
+- ⚡ **Redis clone**, a Redis-compatible server in C++
+- 🧱 Next up: OS, compiler, shell, file system, container runtime and more
+
+---
+
+### 📊 Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=LordwXdev&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LordwXdev&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=LordwXdev&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
 ---
 
-### 📊 GitHub Stats
+### 🐍 Watch the snake eat my commits
 
 <p align="center">
-  <a href="https://git.io/streak-stats">
-    <img src="https://streak-stats.demolab.com?user=LordwXdev&theme=tokyonight&exclude_days=Sat" alt="GitHub Streak" />
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=LordwXdev&theme=tokyonight" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LordwXdev/LordwXdev/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LordwXdev/LordwXdev/output/github-snake.svg" />
+    <img alt="snake eating my contributions" src="https://raw.githubusercontent.com/LordwXdev/LordwXdev/output/github-snake.svg" />
+  </picture>
 </p>
