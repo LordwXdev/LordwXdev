@@ -2,7 +2,7 @@
 <p align="center"><b>史洛君 · CS student · Systems programmer · Trader</b></p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00FF41&center=true&vCenter=true&width=600&lines=%3E+whoami;%3E+Lordwish+from+Haiti+%F0%9F%87%AD%F0%9F%87%B9;%3E+building+a+database+in+C%2B%2B...;%3E+git+push+--force+dreams" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00FF41&center=true&vCenter=true&width=600&lines=%3E+I+AM+LORDWISH;%3E+Lordwish+from+Haiti+%F0%9F%87%AD%F0%9F%87%B9;%3E+Every+expert+was+once+a+beginner+who+didn't+quit+C%2B%2B...;%3E+git+push+--force+dreams" alt="Typing SVG" />
 </p>
 
 ---
