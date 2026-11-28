@@ -1,8 +1,17 @@
 <h1 align="center">Hi, I'm Lordwish 👋</h1>
-<p align="center"><b>史洛君 · CS student · Systems programmer · Trader</b></p>
+<p align="center"><b>史洛君 · CS student · Sofware Devloper </b></p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00FF41&center=true&vCenter=true&width=600&lines=%3E+I+AM+LORDWISH;%3E+Lordwish+from+Haiti+%F0%9F%87%AD%F0%9F%87%B9;%3E+Every+expert+was+once+a+beginner+who+didn't+quit+C%2B%2B...;%3E+git+push+--force+dreams" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00FF41&center=true&vCenter=true&width=600&lines=%3E+I+AM+LORDWISH;%3E+Build+Break+Learn+%2B%2B...;%3E+git+push+--force+dreams" alt="Typing SVG" />
+</p>
+
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LordwXdev/LordwXdev/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LordwXdev/LordwXdev/output/github-snake.svg" />
+    <img alt="snake eating my contributions" src="https://raw.githubusercontent.com/LordwXdev/LordwXdev/output/github-snake.svg" />
+  </picture>
 </p>
 
 ---
@@ -49,14 +58,6 @@ class Lordwish {
 
 ---
 
-### 🚧 Currently building
-
-- 🗄️ **Database from scratch** in C++
-- ⚡ **Redis clone**, a Redis-compatible server in C++
-- 🧱 Next up: OS, compiler, shell, file system, container runtime and more
-
----
-
 ### 📊 Stats
 
 <p align="center">
@@ -69,13 +70,3 @@ class Lordwish {
 </p>
 
 ---
-
-### 🐍 Watch the snake eat my commits
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LordwXdev/LordwXdev/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LordwXdev/LordwXdev/output/github-snake.svg" />
-    <img alt="snake eating my contributions" src="https://raw.githubusercontent.com/LordwXdev/LordwXdev/output/github-snake.svg" />
-  </picture>
-</p>
