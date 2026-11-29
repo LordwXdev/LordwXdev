@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Lordwish 👋</h1>
-<p align="center"><b>史洛君 · CS student · Sofware Devloper </b></p>
+<p align="center"><b>史洛君 · CS student · Software Devloper </b></p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00FF41&center=true&vCenter=true&width=600&lines=%3E+I+AM+LORDWISH;%3E+Build+Break+Learn+%2B%2B...;%3E+git+push+--force+dreams" alt="Typing SVG" />
