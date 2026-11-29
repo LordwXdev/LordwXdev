@@ -5,7 +5,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00FF41&center=true&vCenter=true&width=600&lines=%3E+I+AM+LORDWISH;%3E+Build+Break+Learn+%2B%2B...;%3E+git+push+--force+dreams" alt="Typing SVG" />
 </p>
 
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LordwXdev/LordwXdev/output/github-snake-dark.svg" />
@@ -22,23 +21,14 @@
 class Lordwish {
   string from      = "Haiti 🇭🇹";
   string lives_in  = "Taiwan 🇹🇼";
-  string studies   = "CSIE @ Tamkang University (2024 - 2028)";
+  string studies   = "CSIE @ Tamkang University ";
   vector<string> speaks = {"Haitian Creole", "French", "English", "Mandarin", "Spanish"};
   vector<string> focus  = {"systems programming", "web dev", "databases"};
-  string building  = "my own database and a Redis clone in C++";
-  string goal      = "build my own OS, compiler, shell and more, from scratch";
   bool coffee_required = true;
 };
 ```
 
 ---
-
-### 🛠️ Skills & Tools
-
-<!--
-  Each row is one image. height="24" makes the icons half of the normal 48px.
-  To add or remove a logo, edit the names after ?i= (comma separated).
--->
 
 **Languages**
 
