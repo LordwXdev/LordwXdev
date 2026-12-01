@@ -23,7 +23,7 @@ class Lordwish {
   string lives_in  = "Taiwan 🇹🇼";
   string studies   = "CSIE @ Tamkang University ";
   vector<string> speaks = {"Haitian Creole", "French", "English", "Mandarin", "Spanish"};
-  vector<string> focus  = {"systems programming", "web dev", "databases"};
+  vector<string> focus  = {"systems programming", "cloud", "databases"};
   bool coffee_required = true;
 };
 ```
