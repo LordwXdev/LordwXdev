@@ -19,7 +19,6 @@
 
 ```cpp
 class Lordwish {
-  string from      = "Haiti 🇭🇹";
   string lives_in  = "Taiwan 🇹🇼";
   string studies   = "CSIE @ Tamkang University ";
   vector<string> speaks = {"Haitian Creole", "French", "English", "Mandarin", "Spanish"};
